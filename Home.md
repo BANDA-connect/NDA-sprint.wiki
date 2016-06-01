@@ -1,7 +1,7 @@
 
 ### Registration for NDA Account
 
-We have a new process whereby you can request temporary access to NDA for purposes such as this sprint.  Please see [SOP 17 - Informatics Access to the NDA](http://data-archive.nimh.nih.gov/rdocdb/nda/sharedcontent/about/standard-operating-procedures.html#sop17).  Also see the comment from @danhall100 [here](https://github.com/BANDA-connect/NDA-sprint/issues/11)
+We have a new process whereby you can request temporary access to NDA for purposes such as this sprint.  Please see [SOP 17 - Informatics Access to the NDA](http://data-archive.nimh.nih.gov/rdocdb/nda/sharedcontent/about/standard-operating-procedures.html#sop17).  Also see the comment from Dan Hall [here](https://github.com/BANDA-connect/NDA-sprint/issues/11)
 
 ### Upcoming Webinars with overview on Query and Data Access
 
