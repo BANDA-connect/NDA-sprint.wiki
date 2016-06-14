@@ -1,9 +1,3 @@
-Experiment XML Schema Definitions (XSDs)
-========================================
-
-XSD Organization
-----------------
-
 There are 6 schema files:
 
 * [NDA.experiment](https://github.com/BANDA-connect/NDA-sprint/blob/master/NDAExperimentXSDs/NDA.experiment.xsd)
