@@ -12,7 +12,7 @@ We are running these a bit early specifically so participants in the sprint can 
 
 ### Background and Materials for NDA Sprint
 
-TODO: Add Data Model
+[Entity Relations Diagrams](https://github.com/BANDA-connect/NDA-sprint/wiki/NDA-Entity-Relationship-Diagrams) for key database tables in the NIMH Data Archives.
 
 TODO: Add XSD for Submission Package XML
 
